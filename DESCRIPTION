@@ -1,0 +1,9 @@
+Package: matgpu
+Type: Package
+Title: Matrix Functions on NVIDIA GPU
+Version: 1.0
+Date: 2026-07-15
+Authors@R: c(person("Erin", "Hodgess", role = c("aut", "cre"),
+                    email = "erinm.hodgess@gmail.com"))
+Description: This package contains 2 matrix functions performed on the GPU.
+License: GPL-3

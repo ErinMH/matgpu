@@ -1,0 +1,3 @@
+export("inv1a", "multi1a")
+exportPattern("^[^\\.]")
+useDynLib(matgpu)
